@@ -1,4 +1,6 @@
-# Website design resources — all five from the reel
+# Website design resources — source index and selection rules
+
+## Collection 1 — original five design resources
 
 Reviewed: 2026-11-14. All five names were visually confirmed in the original reel.
 [Original video and verification notes](source-instagram-reel.md).
@@ -83,3 +85,9 @@ The reel labels it “Godly” while showing recent.design. Recent's information
 7. Render the actual result, inspect mobile and desktop, and fix observed issues.
 
 These selection rules are our authored guidance, not a transcript or endorsement from the creator. Browse current documentation when relying on changing capabilities. If a resource cannot be accessed, disclose that limitation and continue with a self-authored design where possible.
+
+## Collection 2 — UI components, charts and effects
+
+[UI creation resources](ui-creation-resources.md) — Aceternity UI, React Bits, 21st.dev, Apache ECharts and Unicorn Studio. Source: [bendoescareer's reel](https://www.instagram.com/reel/DgsPI-QRaj1/), reviewed 2026-12-09.
+
+When creating or refining website UI, read this guide to assess relevant component, chart and effect options alongside Collection 1. Choose resources automatically based on the brief; Andrew does not need to name the libraries. Preserve the stack and visual direction, and use only what earns its performance and maintenance cost.
