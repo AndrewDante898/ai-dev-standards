@@ -8,10 +8,11 @@ Andrew's reusable AI development standards, skills and learning references.
 | --- | --- | --- |
 | [AGENTS.md](AGENTS.md) | Agent entry instructions | Tells a coding agent when to load relevant skills and standards |
 | [Design skill](skills/design-polished-websites/SKILL.md) | Instructions the AI follows | Chooses art direction, builds the page and checks visual quality |
-| [Five website guides](skills/design-polished-websites/references/resources.md) | Resources and selection rules | Explains each website, what the AI learns from it and when to use it |
+| [Original design resources](skills/design-polished-websites/references/resources.md) | Resources and selection rules | Explains each website, what the AI learns from it and when to use it |
+| [UI creation guide](skills/design-polished-websites/references/ui-creation-resources.md) | Components, charts and effects | Explains the second reel's five resources and automatic selection |
 | [Original video notes](skills/design-polished-websites/references/source-instagram-reel.md) | Source and provenance | Links the reel, names its creator and records verification |
 
-## All five websites from the video
+## Collection 1 — five original design websites
 
 **[Watch the original Instagram reel](https://www.instagram.com/reel/Dck7FxNT2wX/)** by buildwaleesh. All five names verified on 2026-11-14.
 
@@ -24,6 +25,22 @@ Andrew's reusable AI development standards, skills and learning references.
 | 05 | [Godly / Recent](https://recent.design/) | Design inspiration and layout direction |
 
 One design skill coordinates these five resources. The AI selects what suits the project; it does not have to use every website.
+
+## Collection 2 — UI components, charts and effects
+
+**[Original reel by bendoescareer](https://www.instagram.com/reel/DgsPI-QRaj1/)** — five recommendations confirmed from its caption on 2026-12-09.
+
+[Read the UI creation guide](skills/design-polished-websites/references/ui-creation-resources.md) for each resource's purpose, AI instructions, use/skip rules, reusable prompts and verification checks.
+
+| ID | Resource | Purpose |
+| --- | --- | --- |
+| UI-01 | [Aceternity UI](https://ui.aceternity.com/) | Animated cards and sections |
+| UI-02 | [React Bits](https://reactbits.dev/) | Text, pointer and background effects |
+| UI-03 | [21st.dev](https://21st.dev/) | Hero and component discovery |
+| UI-04 | [Apache ECharts](https://echarts.apache.org/) | Dashboard charts |
+| UI-05 | [Unicorn Studio](https://www.unicorn.studio/) | Interactive visual scenes |
+
+The design skill now directs the AI to assess this collection automatically during UI creation. It chooses relevant resources; it does not install all five.
 
 ## Use in a project
 
